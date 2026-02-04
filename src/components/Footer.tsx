@@ -46,6 +46,7 @@ export function Footer() {
         <div className="space-y-4">
           <h4 className="font-bold text-foreground">{t('footer.community')}</h4>
           <ul className="space-y-2">
+            <li><Link href="/blog" className="hover:text-primary transition-colors">{t('navbar.blog')}</Link></li>
             <li><Link href="/about" className="hover:text-primary transition-colors">{t('footer.about')}</Link></li>
             <li>
                 <a href="https://github.com/clawdbot/clawdbot" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors flex items-center gap-2">

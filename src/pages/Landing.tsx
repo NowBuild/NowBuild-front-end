@@ -181,6 +181,20 @@ export default function Landing() {
         </div>
       </section>
 
+      {/* Blog entry for SEO */}
+      <section className="py-16 bg-card/20 border-t border-border/40">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+            <h2 className="text-2xl font-bold font-cinzel text-foreground mb-3">{t('landing.blog_title')}</h2>
+            <p className="text-muted-foreground mb-6 max-w-xl mx-auto">{t('landing.blog_desc')}</p>
+            <Button variant="outline" className="rounded-full border-primary/30 text-primary-foreground hover:bg-primary/10 hover:border-primary/50" asChild>
+              <Link href="/blog">
+                {t('landing.blog_btn')}
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+        </div>
+      </section>
+
       {/* SEO Content Block */}
       <section className="py-20 bg-muted/20 border-t border-border/40">
         <div className="max-w-4xl mx-auto px-6 space-y-8">

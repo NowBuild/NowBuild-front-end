@@ -40,6 +40,7 @@ export function Navbar() {
   const navItems = [
     { name: t('navbar.home'), path: "/" },
     { name: t('navbar.showcase'), path: "/showcase" },
+    { name: t('navbar.blog'), path: "/blog" },
     { name: t('navbar.download'), path: "/download" },
     { name: t('navbar.about'), path: "/about" },
     { name: t('navbar.waitlist'), path: "/waitlist" },

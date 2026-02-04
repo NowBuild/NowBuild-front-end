@@ -2,6 +2,7 @@ export default {
   navbar: {
     home: "Home",
     showcase: "Showcase",
+    blog: "Blog",
     download: "Resources",
     about: "Philosophy",
     subscription: "Pricing", // Keep for legacy/admin
@@ -27,6 +28,9 @@ export default {
     btn_showcase: "Witness Miracles",
     btn_idea: "Generate Business Plan First",
     btn_resources: "Resources & Compatibility",
+    blog_title: "Blog & Insights",
+    blog_desc: "Product updates, tips, and industry thoughts—optimized for search and sharing.",
+    blog_btn: "Visit Blog",
     why_title: "Why Choose NowBuild?",
     why_desc: "OpenClaw (Clawdbot/Moltbot) is an excellent open-source playground, but NowBuild is your commercial battlefield.",
     comparison: {
@@ -201,6 +205,15 @@ export default {
       ],
       btn: "Subscribe Now"
     }
+  },
+  blog: {
+    badge: "Blog",
+    title: "Blog",
+    subtitle: "Product updates, tips, and industry thoughts.",
+    page_title: "Blog",
+    page_description: "NowBuild Blog: AI automation, solopreneurship, and product insights.",
+    page_keywords: "NowBuild Blog, AI Agent, solopreneur, automation, OpenClaw",
+    no_posts: "No posts yet. Stay tuned.",
   },
   categories: {
     "⚡ 自动化": "⚡ Automation",

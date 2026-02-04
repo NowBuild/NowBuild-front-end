@@ -10,6 +10,8 @@ import DownloadPage from "@/pages/Download";
 import Waitlist from "@/pages/Waitlist";
 import About from "@/pages/About";
 import Idea from "@/pages/Idea";
+import Blog from "@/pages/Blog";
+import BlogPost from "@/pages/BlogPost";
 import { Navbar } from "@/components/Navbar";
 import { ClerkProvider } from "@clerk/clerk-react";
 
@@ -34,6 +36,8 @@ function AppRouterContent() {
         <Route path="/about" component={About} />
         <Route path="/waitlist" component={Waitlist} />
         <Route path="/idea" component={Idea} />
+        <Route path="/blog" component={Blog} />
+        <Route path="/blog/:slug" component={BlogPost} />
         <Route path="/subscription" component={Waitlist} />
         <Route path="/:rest*" component={Landing} />
       </Switch>

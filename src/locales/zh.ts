@@ -2,6 +2,7 @@ export default {
   navbar: {
     home: "首页",
     showcase: "成功案例",
+    blog: "博客",
     download: "资源下载",
     about: "理念",
     subscription: "订阅计划", // Keep for legacy/admin
@@ -27,6 +28,9 @@ export default {
     btn_showcase: "见证自动化奇迹",
     btn_idea: "先生成商业计划书",
     btn_resources: "资源与兼容性",
+    blog_title: "博客与见解",
+    blog_desc: "产品动态、使用技巧与行业思考，便于搜索引擎收录与传播。",
+    blog_btn: "进入博客",
     why_title: "为什么选择 NowBuild？",
     why_desc: "OpenClaw (Clawdbot/Moltbot) 是优秀的开源实验场，而 NowBuild 是为您打造的商业战场。",
     comparison: {
@@ -201,6 +205,15 @@ export default {
       ],
       btn: "立即订阅"
     }
+  },
+  blog: {
+    badge: "Blog",
+    title: "博客",
+    subtitle: "产品动态、使用技巧与行业思考。",
+    page_title: "博客",
+    page_description: "NowBuild 博客：AI 自动化、一人公司与产品相关的内容与见解。",
+    page_keywords: "NowBuild 博客, AI Agent, 一人公司, 自动化, OpenClaw",
+    no_posts: "暂无文章，敬请期待。",
   },
   categories: {
     "⚡ 自动化": "⚡ 自动化",
