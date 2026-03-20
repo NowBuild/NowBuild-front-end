@@ -58,7 +58,7 @@ export default function Landing() {
             className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-8"
           >
             <SignedOut>
-                <SignInButton mode="modal" forceRedirectUrl="/#/subscription">
+                <SignInButton mode="modal" forceRedirectUrl="/#/waitlist">
                     <Button size="lg" className="rounded-full px-10 h-14 text-lg font-bold bg-primary hover:bg-primary/90 text-white shadow-[0_0_20px_rgba(192,0,0,0.4)] hover:shadow-[0_0_30px_rgba(192,0,0,0.6)] transition-all hover:scale-105 border border-white/10">
                         <Rocket className="mr-2 h-5 w-5" />
                         {t('navbar.launch')}
@@ -67,7 +67,7 @@ export default function Landing() {
             </SignedOut>
             <SignedIn>
                 <Button size="lg" className="rounded-full px-10 h-14 text-lg font-bold bg-primary hover:bg-primary/90 text-white shadow-[0_0_20px_rgba(192,0,0,0.4)] hover:shadow-[0_0_30px_rgba(192,0,0,0.6)] transition-all hover:scale-105 border border-white/10" asChild>
-                    <Link href="/subscription">
+                    <Link href="/waitlist">
                         <Rocket className="mr-2 h-5 w-5" />
                         {t('navbar.console')}
                     </Link>
